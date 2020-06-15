@@ -9,7 +9,7 @@ I have just started ASP.net MVC Core 3.1 for learning and I want to share with y
 
 ## Sample code:
 
-[1 - DataFromControllerToView](https://github.com/mahmood-ghaem/AndroidTutorialSamples_Intermediate/wiki/1-CountDownTimer-Demo)
+[1 - Data From Controller To View](https://github.com/mahmood-ghaem/ASP.NET_MVC_Core3.1_Tutorial/wiki/01-Data-From-Controller-To-View)
 
 
 I would be happy to know your feedback and help me to develop these examples.
