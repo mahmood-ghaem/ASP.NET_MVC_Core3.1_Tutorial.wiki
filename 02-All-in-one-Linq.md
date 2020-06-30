@@ -2,7 +2,7 @@
 
 ![Data From Controller To View](https://github.com/mahmood-ghaem/ASP.NET_MVC_Core3.1_Tutorial/blob/master/Linq/linq-architecture-diagram.png)
 
-In this project, I will explain the following concepts with an example
+In this project, I will explain the 40 Linq sample:
 * Linq Query
 * Linq Method
 
